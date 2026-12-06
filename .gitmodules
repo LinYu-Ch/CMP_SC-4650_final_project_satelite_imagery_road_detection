@@ -1,0 +1,3 @@
+[submodule "Satellite-Image-Road-Segmentation"]
+	path = Satellite-Image-Road-Segmentation
+	url = https://github.com/aavek/Satellite-Image-Road-Segmentation.git
